@@ -1,0 +1,68 @@
+body{
+    background-color: white;
+}
+h1{
+    color:white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 7px;
+    margin-bottom: 21px;
+}
+h3{
+    font-size: 25px;
+    color:yellow;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -3px;
+    margin-bottom: 15px;
+}
+.back{
+    background:linear-gradient(to right, rgb(12, 12, 251), rgb(83, 201, 248));
+    padding:15px;
+}
+p{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size: 25px;
+}
+.new{
+    background-color: white;
+    box-shadow:0 3px 15px black;
+    border-radius: 10px;
+    width:25%;
+    padding: 19px;
+    transition: transform 0.3s ease;
+    margin-left: 10px;
+    margin-right: 30px;
+}
+.list li{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.new:hover{
+    cursor: pointer;
+    background: linear-gradient( to right, rgb(254, 254, 95), rgb(255, 190, 70));
+    transform: scale(1.05);
+}
+.elements{
+    display: flex;
+    justify-content: center;
+}
+button{
+    background:linear-gradient( to right, rgb(36, 196, 111), rgb(59, 255, 59));
+    font-size: 15px;
+    border-radius: 8px;
+    font-family:Arial, Helvetica, sans-serif;
+    border:none;
+    margin-left: 670px;
+    padding: 8px;
+    margin-top: -15px;
+    transition: transform 0.3s ;
+}
+button:hover{
+    background-color: rgb(5, 215, 5);
+    cursor: pointer;
+     transform : scale(1.05);
+
+}

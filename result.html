@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="results.css">
+</head>
+<body>
+<h1 style="color: white; font-size: 50px; font-family: Arial, Helvetica, sans-serif; margin-top: -30px;"> Results Page !</h1>
+<div class="result-box">
+    <h1 id="user" style="margin-top: 2px;"> Hello</h1>
+
+    <div class="scorebox">
+        <div class="correct-items" id="correct"> Correct : 0</div>
+        <div class="Incorrect-items" id="incorrect"> Incorrect : 0</div>
+    </div>
+
+    <div class="total-score" id="total-score"> Total Score : 0/15</div>
+
+    <button onclick="gohome()"> Try Again</button>
+</div>
+
+<script>
+
+    // get data from local storage
+    const username = localStorage.getItem("quizUsername") || "Guest";
+    const score = parseInt(localStorage.getItem("quizScore")) || 0;
+    const totalQuestions = 15;
+ 
+    // calculate correct and incorrect answers
+
+     correctAnswers = score;
+    IncorrectAnswers = totalQuestions - score;
+
+    // Display results
+
+    document.getElementById("user").innerHTML = "Hello , " + username;
+    document.getElementById("correct").innerHTML = "Correct Answers : " + correctAnswers;
+    document.getElementById("incorrect").innerHTML = "Incorrect Answers : " + IncorrectAnswers;
+    document.getElementById("total-score").innerHTML = "Total Score : " +  score  + " / " +  totalQuestions;
+
+    // function to get home
+
+    function gohome(){
+        window.location.href="login.html";
+    }
+</script>
+
+
+</body>
+</html>
